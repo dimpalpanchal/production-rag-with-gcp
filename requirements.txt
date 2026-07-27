@@ -1,0 +1,66 @@
+# ==============================================================================
+# PRODUCTION RAG - REQUIREMENTS
+# ==============================================================================
+
+# --- CORE API & WEB FRAMEWORK ---
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+streamlit
+numpy
+pytz
+nest-asyncio
+
+# --- GOOGLE CLOUD PLATFORM ---
+google-cloud-storage
+google-cloud-aiplatform
+google-cloud-discoveryengine
+google-cloud-documentai
+cloud-sql-python-connector
+
+# --- VECTOR DB & RETRIEVAL ---
+qdrant-client
+flashrank
+redis
+sqlalchemy
+pg8000
+
+# --- LANGCHAIN & AGENTIC ORCHESTRATION ---
+langchain
+langgraph
+langchain-google-vertexai
+langchain-groq
+langchain-community
+langchain-openai
+pydantic>=2.0.0
+
+# --- DOCUMENT PARSING ---
+# Parsing handled by Google Document AI
+python-pptx
+python-docx
+pypdf
+beautifulsoup4
+
+# --- OBSERVABILITY ---
+langsmith
+logfire[fastapi,requests]
+loguru
+
+# --- GUARDRAILS ---
+nemoguardrails
+langchain-nvidia-ai-endpoints
+
+# --- LLM GATEWAY ---
+portkey-ai
+
+# --- EVALUATION ---
+ragas
+deepeval
+langfuse
+sentence-transformers
+
+# --- LANGGRAPH POSTGRES CHECKPOINTER ---
+psycopg[binary]
+psycopg-pool
+langgraph-checkpoint-postgres
